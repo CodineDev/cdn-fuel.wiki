@@ -1,4 +1,4 @@
-![cdn-fuel-playerownedgasstations](https://user-images.githubusercontent.com/95599217/190387020-bc8ebc39-590b-40b6-bf24-b8b718d72c7f.png)
+![cdn-fuel-playerownedgasstations](https://user-images.githubusercontent.com/95599217/190388964-de8315ee-e483-478a-9561-6f7d86d38739.png)
 
 ### Current Concepts / Plans
 
