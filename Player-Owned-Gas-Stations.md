@@ -1,6 +1,6 @@
 ![cdn-fuel-playerownedgasstations](https://user-images.githubusercontent.com/95599217/190387020-bc8ebc39-590b-40b6-bf24-b8b718d72c7f.png)
 
-**Current Concepts / Plans**
+### Current Concepts / Plans
 
 - Players can purchase locations to own.
 - Owners can purchase fuel and get it delivered. _(Or deliver it themselves!)_
