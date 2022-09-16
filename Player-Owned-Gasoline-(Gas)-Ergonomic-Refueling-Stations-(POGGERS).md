@@ -7,6 +7,7 @@
 - Players can purchase locations to own.
 - Owners can purchase fuel and get it delivered. _(Or deliver it themselves!)_
 - Fuel Pumps rely on the fuel amount in the Gas Station's reserves.
+- Emergency Shut-off Valve.
 - Integration with [Keep's Oil Field Resource.](https://github.com/swkeep/keep-oilwell)
 - Whitelisted Citizen-IDs being able to manage the Gas Station. *(Granted by Owner!)*
 
