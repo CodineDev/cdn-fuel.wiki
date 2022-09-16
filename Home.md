@@ -1,13 +1,3 @@
-# WORK IN PROGRESS!
-
-# WORK IN PROGRESS!
-
-# WORK IN PROGRESS!
-
-# WORK IN PROGRESS!
-
-# WORK IN PROGRESS! 
-
 # CDN-Fuel Roadmap
 
 ![cdn-fuel-roadmap](https://user-images.githubusercontent.com/95599217/190390003-7595a4c0-9a95-434a-9c1d-30cb92c647d0.png)
