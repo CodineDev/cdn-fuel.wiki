@@ -12,3 +12,7 @@
 **Always Taking Suggestions**
 
 We are always open to taking suggestions on our [Discord Server](https://discord.gg/Ta6QNnuxM2)! 
+
+### Your ideas!
+
+(TBD)
