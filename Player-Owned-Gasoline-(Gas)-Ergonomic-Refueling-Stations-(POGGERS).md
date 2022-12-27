@@ -12,7 +12,7 @@
 - Changeable Fuel Pricing.
 - Manageable Company Funds via Management Menu.
 
-### Future Plans
+### Future Plans (No Timeframe on These Changes)
 
 - Players can hire employees.
 - Owners can deliver fuel themselves.
