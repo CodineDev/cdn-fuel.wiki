@@ -2,14 +2,21 @@
 
 **************
 
-### Current Concepts / Plans
+### Current Live Updates
 
 - Players can purchase locations to own.
-- Owners can purchase fuel and get it delivered. _(Or deliver it themselves!)_
+- Owners can purchase fuel and get it delivered.
 - Fuel Pumps rely on the fuel amount in the Gas Station's reserves.
 - Emergency Shut-off Valve.
-- Integration with [Keep's Oil Field Resource.](https://github.com/swkeep/keep-oilwell)
-- Whitelisted Citizen-IDs being able to manage the Gas Station. *(Granted by Owner!)*
+- Changeable Names.
+- Changeable Fuel Pricing.
+- Manageable Company Funds via Management Menu.
+
+### Future Plans
+
+- Players can hire employees.
+- Owners can deliver fuel themselves.
+- Integration with [keep-oilwell](https://github.com/swkeep/keep-oilwell).
 
 
 **Always Taking Suggestions**
